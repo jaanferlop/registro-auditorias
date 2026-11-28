@@ -29,6 +29,9 @@ app.use(express.urlencoded({extended: true}));
 //configuracion de la carpeta publica
 app.use(express.static(path.join(__dirname, "..", "public")));
 
+// prototipo del proyecto integrador (módulos ES): http://localhost:3000/integrador/
+app.use("/integrador", express.static(path.join(__dirname, "..", "integrador")));
+
 // recibe el formulario, valida y guarda en el CSV y en MySQL
 app.post("/registrar", async (req, res) => {
   try {

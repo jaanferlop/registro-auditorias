@@ -1,0 +1,10 @@
+[
+  { "codigo": "AUD-FIN", "nombre": "Auditoría financiera", "riesgo": "alto", "horas": 40, "tarifaHora": 95000 },
+  { "codigo": "AUD-TI", "nombre": "Seguridad de la información (TI)", "riesgo": "alto", "horas": 30, "tarifaHora": 110000 },
+  { "codigo": "AUD-LEG", "nombre": "Cumplimiento legal", "riesgo": "alto", "horas": 28, "tarifaHora": 100000 },
+  { "codigo": "AUD-COM", "nombre": "Compras y contratación", "riesgo": "medio", "horas": 36, "tarifaHora": 80000 },
+  { "codigo": "AUD-NOM", "nombre": "Nómina y talento humano", "riesgo": "medio", "horas": 24, "tarifaHora": 75000 },
+  { "codigo": "AUD-INV", "nombre": "Inventarios y bodega", "riesgo": "medio", "horas": 32, "tarifaHora": 70000 },
+  { "codigo": "AUD-CAL", "nombre": "Calidad (ISO 9001)", "riesgo": "bajo", "horas": 20, "tarifaHora": 65000 },
+  { "codigo": "AUD-AMB", "nombre": "Gestión ambiental", "riesgo": "bajo", "horas": 16, "tarifaHora": 60000 }
+]

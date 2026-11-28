@@ -4,6 +4,8 @@ Aplicación web para registrar los hallazgos de auditorías internas. Los datos 
 
 Proyecto práctico de aula de la Unidad 2 — Lenguaje de Programación para la Web.
 
+> **Proyecto integrador (3.er corte):** la carpeta [`integrador/`](integrador/) contiene la continuación de este caso, con POO estricta y dos APIs externas. Se abre en http://localhost:3000/integrador/ y se explica en [`integrador/README.md`](integrador/README.md).
+
 ## Tecnologías
 
 - **Frontend:** HTML5 semántico, CSS3 (responsivo, con variables) y JavaScript.

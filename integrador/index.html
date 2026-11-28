@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orden de auditoría — Proyecto integrador</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="cabecera">
+    <h1>Orden de auditoría</h1>
+    <p>Arma un plan de auditoría, cotiza los viáticos, convierte el valor a tu moneda y paga.</p>
+  </header>
+
+  <main>
+    <div id="avisos" role="status" aria-live="polite"></div>
+
+    <section aria-labelledby="t-auditor">
+      <h2 id="t-auditor">1. Auditor responsable</h2>
+      <form id="formAuditor">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name">
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" required autocomplete="email">
+
+        <label for="ciudad">Ciudad o ubicación de la auditoría</label>
+        <div class="fila">
+          <select id="ciudad" name="ciudad" required>
+            <option value="">Selecciona…</option>
+          </select>
+          <button type="button" id="btnUbicacion" class="secundario">Usar mi ubicación</button>
+        </div>
+
+        <div class="privacidad">
+          <h3>Aviso de privacidad</h3>
+          <p>
+            Usamos tu nombre, correo y ubicación solo para generar la orden de auditoría y guardar el historial
+            en este navegador (localStorage). No enviamos estos datos a ningún servidor propio. Los datos de
+            tarjeta, documento y celular de los medios de pago se validan en memoria y nunca se almacenan ni se envían.
+            Puedes borrar el historial cuando quieras. Tratamiento conforme a la Ley 1581 de 2012.
+          </p>
+          <label class="casilla">
+            <input type="checkbox" id="autorizo" name="autorizo" required>
+            Autorizo el tratamiento de mis datos personales
+          </label>
+        </div>
+
+        <button type="submit">Registrar auditor</button>
+        <p id="resumenAuditor" class="resumen"></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="t-catalogo">
+      <h2 id="t-catalogo">2. Áreas disponibles para auditar</h2>
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <section aria-labelledby="t-plan">
+      <h2 id="t-plan">3. Plan de auditoría</h2>
+      <p id="planVacio">Aún no has agregado áreas al plan.</p>
+      <div class="tabla-scroll">
+        <table>
+          <thead>
+            <tr><th>Área</th><th>Horas</th><th>Subtotal</th><th><span class="solo-lector">Acciones</span></th></tr>
+          </thead>
+          <tbody id="cuerpoPlan"></tbody>
+        </table>
+      </div>
+      <button type="button" id="btnVaciar" class="secundario">Vaciar plan</button>
+    </section>
+
+    <section aria-labelledby="t-cotizacion">
+      <h2 id="t-cotizacion">4. Viáticos y valor total</h2>
+      <p>Los viáticos dependen de la distancia a la oficina de Medellín y del clima en la sede.</p>
+      <div class="fila">
+        <button type="button" id="btnCotizar">Cotizar viáticos</button>
+        <div>
+          <label for="moneda">Ver el total en</label>
+          <select id="moneda">
+            <option value="COP">COP (pesos colombianos)</option>
+            <option value="USD">USD (dólares)</option>
+            <option value="EUR">EUR (euros)</option>
+          </select>
+        </div>
+      </div>
+      <dl class="datos totales">
+        <dt>Honorarios</dt><dd id="tHonorarios">$ 0</dd>
+        <dt>Viáticos</dt><dd id="tViaticos">Sin cotizar</dd>
+        <dt>Total en COP (sin comisión de pago)</dt><dd id="tTotal">$ 0</dd>
+        <dt>Total convertido</dt><dd id="tConvertido">—</dd>
+      </dl>
+      <p id="tDetalle" class="resumen"></p>
+    </section>
+
+    <section aria-labelledby="t-pago">
+      <h2 id="t-pago">5. Pago de los honorarios</h2>
+      <form id="formPago" autocomplete="off">
+        <label for="medioPago">Medio de pago</label>
+        <select id="medioPago" name="medio">
+          <option value="tarjeta">Tarjeta</option>
+          <option value="pse">PSE</option>
+          <option value="nequi">Nequi</option>
+        </select>
+        <div id="camposPago"></div>
+        <p class="resumen">La comisión depende del medio de pago y se suma al total al pagar.</p>
+        <button type="submit" id="btnPagar">Pagar</button>
+      </form>
+    </section>
+
+    <section id="recibo" class="recibo" aria-live="polite" hidden></section>
+
+    <section aria-labelledby="t-historial">
+      <h2 id="t-historial">Historial de órdenes</h2>
+      <p id="historialVacio">Todavía no hay órdenes pagadas.</p>
+      <ul id="listaHistorial" class="historial"></ul>
+      <button type="button" id="btnBorrarHistorial" class="secundario" hidden>Borrar historial</button>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>
+      Tasas de cambio:
+      <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>.
+      Clima: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo.com</a>
+      (licencia CC BY 4.0). Ubicación: Geolocation API del navegador.
+    </p>
+  </footer>
+</body>
+</html>

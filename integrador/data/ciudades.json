@@ -1,0 +1,13 @@
+[
+  { "nombre": "Medellín", "lat": 6.2442, "lon": -75.5812 },
+  { "nombre": "Bogotá", "lat": 4.711, "lon": -74.0721 },
+  { "nombre": "Cali", "lat": 3.4516, "lon": -76.532 },
+  { "nombre": "Barranquilla", "lat": 10.9685, "lon": -74.7813 },
+  { "nombre": "Cartagena", "lat": 10.391, "lon": -75.4794 },
+  { "nombre": "Santa Marta", "lat": 11.2408, "lon": -74.199 },
+  { "nombre": "Bucaramanga", "lat": 7.1193, "lon": -73.1227 },
+  { "nombre": "Cúcuta", "lat": 7.8939, "lon": -72.5078 },
+  { "nombre": "Pereira", "lat": 4.8133, "lon": -75.6961 },
+  { "nombre": "Manizales", "lat": 5.0703, "lon": -75.5138 },
+  { "nombre": "Pasto", "lat": 1.2136, "lon": -77.2811 }
+]
