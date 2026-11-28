@@ -243,3 +243,11 @@ Las capas solo dependen hacia abajo: la interfaz conoce al modelo y a los servic
 - Nequi: celular de 10 dígitos que empiece por 3, por ejemplo `3001234567`.
 - Los viáticos no se cobran desde $3.000.000 en honorarios (política ilustrativa).
 - Las tarifas, las comisiones y los montos son ilustrativos.
+
+## Créditos
+
+- **Autor:** Jaime Andrés Fernández López (trabajo individual) · GitHub: [jaanferlop](https://github.com/jaanferlop)
+- **Asignatura:** Lenguajes de Programación para la Web (LPW01) · Ingeniería de Software · Fundación Universitaria María Cano · 2026-2
+- **Docente:** Luis Fernando Sánchez Pérez
+- **Base del enunciado:** proyecto integrador "Coquito Amarillo SAS" (empresa ficticia con fines académicos), adaptado al caso de auditorías con autorización del docente.
+- **Datos externos:** tasas de cambio de [ExchangeRate-API](https://www.exchangerate-api.com) y clima de [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0).
