@@ -273,6 +273,29 @@ td button {
   border: 2px solid var(--ok-texto);
 }
 
+.recibo:focus {
+  outline: none;
+}
+
+.recibo.resaltado {
+  animation: resaltar 1.4s ease;
+}
+
+@keyframes resaltar {
+  0% {
+    background: var(--aviso-fondo);
+  }
+  100% {
+    background: var(--superficie);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .recibo.resaltado {
+    animation: none;
+  }
+}
+
 .historial {
   list-style: none;
   padding: 0;

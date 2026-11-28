@@ -477,6 +477,12 @@ export class AuditoriaUI {
     contenedor.append(this.#crear("h3", { textContent: "Recibo" }), lista);
     contenedor.hidden = false;
     contenedor.scrollIntoView({ behavior: "smooth", block: "start" });
+
+    // resaltado breve: así se nota que el recibo se actualizó aunque ya estuviera a la vista
+    contenedor.classList.remove("resaltado");
+    void contenedor.offsetWidth; // fuerza a reiniciar la animación
+    contenedor.classList.add("resaltado");
+    contenedor.focus({ preventScroll: true });
   }
 
   #pintarHistorial() {
